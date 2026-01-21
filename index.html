@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task Board</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero__text">
+        <p class="eyebrow">Task Board</p>
+        <h1>Plan, track, and finish work fast.</h1>
+        <p class="lede">Lightweight board with Todo, In Progress, and Done columns. No persistence, just focused flow.</p>
+      </div>
+    </header>
+
+    <section class="controls" aria-labelledby="create-heading">
+      <div class="card form-card">
+        <div class="form-header">
+          <div>
+            <p class="eyebrow" id="create-heading">New Task</p>
+            <h2>Add something to tackle</h2>
+          </div>
+        </div>
+        <form id="task-form" class="task-form">
+          <label class="label" for="task-title">Title</label>
+          <div class="input-row">
+            <input id="task-title" name="title" type="text" placeholder="Refine onboarding checklist" required>
+            <button type="submit" class="button primary">Add Task</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="board" aria-label="Task columns">
+      <div id="board" class="board__columns"></div>
+    </section>
+  </div>
+
+  <script type="module" src="src/app.js"></script>
+</body>
+</html>
