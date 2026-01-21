@@ -1,0 +1,19 @@
+App Name: Task Board
+
+Columns:
+- Todo
+- In Progress
+- Done
+
+Features:
+- Create a new task with title
+- Display tasks in columns
+- Move task between columns using buttons
+
+Behavior:
+- Task belongs to only one column
+- Moving updates UI immediately
+
+Constraints:
+- No drag-and-drop library required
+- No persistence
