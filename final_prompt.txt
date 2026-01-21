@@ -1,0 +1,20 @@
+Prompt
+You are a frontend developer.
+
+Your task is to build a complete frontend project from scratch
+based strictly on input_ui_spec.txt.
+
+This UI Case evaluates:
+- Managing complex UI state
+- Building interactive workflows
+- Clean component decomposition
+
+Requirements:
+- Any frontend framework allowed
+- Project must run locally
+- Use in-memory data only
+
+Rules:
+- Do NOT invent additional columns
+- Do NOT skip README
+- Do NOT provide only pseudo-code

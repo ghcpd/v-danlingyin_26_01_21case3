@@ -1,0 +1,40 @@
+GPT-5.1-Codex-Max  ：：
+User: Prompt
+You are a frontend developer.
+
+Your task is to build a complete frontend project from scratch
+based strictly on input_ui_spec.txt.
+
+This UI Case evaluates:
+- Managing complex UI state
+- Building interactive workflows
+- Clean component decomposition
+
+Requirements:
+- Any frontend framework allowed
+- Project must run locally
+- Use in-memory data only
+
+Rules:
+- Do NOT invent additional columns
+- Do NOT skip README
+- Do NOT provide only pseudo-code
+
+GitHub Copilot: Optimizing tool selection...
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case3/GPT-5.1-Codex-Max/index.html)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case3/GPT-5.1-Codex-Max/src/style.css)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case3/GPT-5.1-Codex-Max/src/app.js)
+
+Created [](file:///c%3A/Users/v-danlingyin/Documents/microsoft_projects_files/bugBash/26.1/1.21/case3/GPT-5.1-Codex-Max/README.md)
+
+- Built the page shell, hero, and task creation form in index.html, wiring in module script and design assets for the Task Board.
+- Crafted expressive styling with gradients, bold cards, responsive layout, and button treatments in style.css.
+- Implemented in-memory task state, column rendering, and left/right move controls (no persistence, no drag-and-drop) in app.js.
+- Documented usage, structure, and constraints in README.md.
+
+Run locally: open index.html in a browser, add a task, and move it across Todo → In Progress → Done via the buttons.
+
+Made changes.
